@@ -1,0 +1,14 @@
+GRID_SIZE = 8
+TILE_SIZE = 70
+TOP_UI = 90
+
+SIDE_PANEL_W = 260
+PANEL_COLLAPSED_W = 36
+
+WIDTH = GRID_SIZE * TILE_SIZE + SIDE_PANEL_W
+HEIGHT = GRID_SIZE * TILE_SIZE + TOP_UI
+FPS = 60
+
+# Team selection config
+TEAM_SIZE = 4
+TEAM_POINT_LIMIT = 10  # total allowed points for your team
